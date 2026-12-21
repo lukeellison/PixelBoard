@@ -1,3 +1,11 @@
+> **This is a fork of [PixelBoard](https://github.com/Akshayykadam/PixelBoard).** It tracks upstream and adds three changes, each also offered upstream as a pull request:
+>
+> - [#219](https://github.com/Akshayykadam/PixelBoard/pull/219): a full-length Rambler dictation finishes, and Retry recovers long ones.
+> - [#220](https://github.com/Akshayykadam/PixelBoard/pull/220): settings dialogs open on Gboard 18.6.3.
+> - [#221](https://github.com/Akshayykadam/PixelBoard/pull/221): a history of Rambler recordings, with Retry (Gboard 18.8.3 only).
+>
+> This fork ships source only. Build it yourself with `./build.sh -r /path/to/gboard-18.8.3.apkm`: `-r` rebuilds the patches from source, and needs `GITHUB_ACTOR` and `GITHUB_TOKEN` set for the Morphe Gradle plugin. For ready-made releases, use the upstream project. The download links below are its releases, without these changes.
+
 <div align="center">
 
 # PixelBoard
